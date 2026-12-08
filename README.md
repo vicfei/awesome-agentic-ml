@@ -125,6 +125,7 @@ The training loop's fuel is data the model (or an agent) generates itself:
 | Benchmark | Measures | Link |
 |---|---|---|
 | **MLE-bench** | End-to-end ML engineering, Kaggle-style | [paper](https://arxiv.org/abs/2410.07095) · [code](https://github.com/openai/mle-bench) |
+| **Bench-DoReMi** | Agents repairing a trained model by editing its weights: fix the target fault, keep accuracy on other inputs (preprint) | [paper](https://arxiv.org/abs/2612.04093) · [code](https://github.com/HeartyHaven/Bench-DoReMi) |
 
 ## Open problems
 

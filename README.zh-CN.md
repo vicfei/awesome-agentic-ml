@@ -125,6 +125,7 @@ flowchart LR
 | 基准 | 度量什么 | 链接 |
 |---|---|---|
 | **MLE-bench** | 端到端机器学习工程，Kaggle 式 | [论文](https://arxiv.org/abs/2410.07095) · [代码](https://github.com/openai/mle-bench) |
+| **Bench-DoReMi** | agent 直接改权重修复已训练模型：修掉目标故障、保住其他输入的准确率（预印本） | [论文](https://arxiv.org/abs/2612.04093) · [代码](https://github.com/HeartyHaven/Bench-DoReMi) |
 
 ## 悬而未决的问题
 
